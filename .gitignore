@@ -1,0 +1,8 @@
+# Local Blender source, intermediate PNG renders, and automated QC artifacts
+blender/
+qc/
+scripts/
+hero_chromium_front.png
+hero_gem.png
+*.pyc
+__pycache__/
